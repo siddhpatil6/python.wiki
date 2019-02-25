@@ -1,5 +1,6 @@
 Welcome to the python wiki!
 
+```
 >>> 2+3
 5
 >>> 8+4
@@ -50,3 +51,4 @@ avin
 
 >>> print(r'c:\docs\navin')  
 c:\docs\navin
+```
