@@ -1,3 +1,10 @@
+Note -
+
+String is immutable <br>
+len function is used to print length of string<br>
+_ used to store last value<br>
+
+
 ```
 >>> x=2
 	  
@@ -52,42 +59,42 @@ Traceback (most recent call last):
   File "<pyshell#39>", line 1, in <module>
     name[8]
 IndexError: string index out of range
->>> name[-1]
+>>> name[-1] // - value starts printing reverse
 	  
 'e'
 >>> name[-2]
-	  
+
 'b'
->>> name[-7]
-	  
+>>> name[-7] 
 'y'
->>> name[0:2]
-	  
+
+>>> name[0:2]	  
 'yo'
->>> name[1:4]
-	  
+
+>>> name[1:4]	  
 'out'
->>> name[1:]
-	  
+
+>>> name[1:]	  
 'outube'
->>> name[:4]
-	  
+
+>>> name[:4]	  
 'yout'
->>> name[3:10]
-	  
+
+>>> name[3:10]	  
 'tube'
->>> name[0:1]='my'
-	  
+
+>>> name[0:1]='my' // String is immutable
 Traceback (most recent call last):
   File "<pyshell#48>", line 1, in <module>
     name[0:1]='my'
 TypeError: 'str' object does not support item assignment
+
 >>> name[0]='r'
-	  
 Traceback (most recent call last):
-  File "<pyshell#49>", line 1, in <module>
+File "<pyshell#49>", line 1, in <module>
     name[0]='r'
 TypeError: 'str' object does not support item assignment
+
 >>> 'my '+name['3:6']
 	  
 Traceback (most recent call last):
@@ -97,6 +104,7 @@ TypeError: string indices must be integers
 
 >>> 'my '+name[3:6]
 'my tub'
+
 >>> name='Siddhant'
 	  
 >>> len('siddhant')
