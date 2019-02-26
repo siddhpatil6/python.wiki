@@ -1,6 +1,7 @@
 ## Note:
 * id use to specify the address of a variable
-* type() use to specify type of variable whether its int or float.
+* type() use to specify the type of variable whether its int or float.
+* PI=3.15 you can specify intention writing variable in the capital that it's constant but you can't stop anyone by changing it.
 
 ```
 >>> num=5
