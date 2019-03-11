@@ -1,0 +1,1 @@
+* In Python there is no Pass By Reference and Pass by Value
