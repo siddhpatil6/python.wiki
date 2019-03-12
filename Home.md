@@ -8,6 +8,6 @@ Basic Notes -
 
 
 Python Supports:
-OOP
-Procedural Programming
-Functional Programming
+* OOP
+* Procedural Programming
+* Functional Programming
