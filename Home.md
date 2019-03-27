@@ -1,19 +1,19 @@
 Welcome to the python wiki!
 
-Basic Notes -
+## Basic Notes -
 
 * List - []
 * Tuples - ()
 * Set - {}
 
 
-Python Supports:
+## Python Supports:
 * OOP
 * Procedural Programming
 * Functional Programming
 
 
-Python Major Concepts or Pillars:
+## Python Major Concepts or Pillars:
 1. Object
 2. Class
 3. Inheritance
