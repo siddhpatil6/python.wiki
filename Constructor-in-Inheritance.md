@@ -1,4 +1,4 @@
-Program 👍 
+# 1 Program 👍 
 ```
 class A:
         def __init__(self):
@@ -26,13 +26,13 @@ class B(A):
 b=B()
 ```
 
-Output:
+# Output:
 ```
 in a init
 In B Init
 ```
 
-Program:
+# 2 Program 👍 
 ```
 class A:
     def __init__(self):
@@ -68,7 +68,7 @@ c = C()
 
 * Note - It prefers Left Inheritance so it prints A init method.
 
-Output:
+# Output:
 ```
 in A init
 in C Init
